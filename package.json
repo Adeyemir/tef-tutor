@@ -1,0 +1,42 @@
+{
+  "name": "tef-tutor",
+  "version": "0.1.0",
+  "description": "WhatsApp-based French tutor agent for TEF exam preparation, powered by Photon SDK and Gemini",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "tsx scripts/seed-content.ts",
+    "generate:passages": "tsx scripts/generate-passages.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "french",
+    "tef",
+    "language-learning",
+    "whatsapp",
+    "ai-agent",
+    "photon"
+  ],
+  "author": "Ade (Jokanola Adeyemi)",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@photon-ai/imessage-kit": "^2.1.2",
+    "@supabase/supabase-js": "^2.49.0",
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^17.4.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
